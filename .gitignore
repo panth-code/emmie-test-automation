@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+
+# Markdown run summaries
+reports/
+
+# Local environment and stored sessions
+.env
+.env.*
+!.env.example
+.auth/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.log
